@@ -1,0 +1,15 @@
+
+{
+  "name": "session-recorder-sdk",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/session-recorder-entry.js --bundle --minify --format=iife --outfile=dist/session-recorder.min.js"
+  },
+  "dependencies": {
+    "@rrweb/record": "^2.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
