@@ -51,3 +51,7 @@ await SessionRecorder.start({
     apiBaseUrl: "https://sessionReplay.sudlife.in"
 
 });
+
+
+<img width="935" height="97" alt="image" src="https://github.com/user-attachments/assets/a6d22da6-ba0d-48ee-a373-242e6cd3aa00" />
+
